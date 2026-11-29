@@ -28,6 +28,9 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 8. **Kvízová hra**
    - Vědomostní hra s otázkami a vyhodnocováním odpovědí.
 
+9. **Seznam úkolů**
+   - Program pro přidávání, zobrazování a označování splněných úkolů.
+
 ## Popis projektů
 
 - Automat na kávu – jednoduchý program pro výběr kávy.
@@ -38,6 +41,7 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 - Hádání čísla – hra, ve které uživatel hádá číslo vygenerované počítačem.
 - Generátor hesel – program pro generování náhodných hesel podle zadané délky.
 - Kvízová hra – vědomostní hra, ve které uživatel odpovídá na otázky s možnostmi A, B a C. Program kontroluje správnost odpovědí, počítá získané body a na konci zobrazí celkový výsledek.
+- Seznam úkolů – jednoduchý program pro správu úkolů. Umožňuje přidávat nové úkoly, zobrazovat jejich stav a označovat je jako splněné.- Seznam úkolů – jednoduchý program pro správu úkolů. Umožňuje přidávat nové úkoly, zobrazovat jejich stav a označovat je jako splněné.
 
 ## Použité technologie
 
