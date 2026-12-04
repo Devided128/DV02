@@ -3,3 +3,4 @@ def pozdrav():
     print(f"Ahoj, {jmeno}!")
 
 pozdrav()
+print("Toto je konec programu.")
