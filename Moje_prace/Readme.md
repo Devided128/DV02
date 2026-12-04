@@ -31,6 +31,9 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 9. **Seznam úkolů**
    - Program pro přidávání, zobrazování a označování splněných úkolů.
 
+10. **Evidence kontaktů**
+    - Program pro ukládání, vyhledávání a mazání kontaktů.
+
 ## Popis projektů
 
 - Automat na kávu – jednoduchý program pro výběr kávy.
@@ -42,6 +45,7 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 - Generátor hesel – program pro generování náhodných hesel podle zadané délky.
 - Kvízová hra – vědomostní hra, ve které uživatel odpovídá na otázky s možnostmi A, B a C. Program kontroluje správnost odpovědí, počítá získané body a na konci zobrazí celkový výsledek.
 - Seznam úkolů – jednoduchý program pro správu úkolů. Umožňuje přidávat nové úkoly, zobrazovat jejich stav a označovat je jako splněné.- Seznam úkolů – jednoduchý program pro správu úkolů. Umožňuje přidávat nové úkoly, zobrazovat jejich stav a označovat je jako splněné.
+- Evidence kontaktů – program pro správu kontaktů, který umožňuje ukládat jména a telefonní čísla, vyhledávat kontakty a mazat je.
 
 ## Použité technologie
 
