@@ -40,6 +40,8 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 12. **Generátor pozdravů**
     - Program pro vytváření pozdravů podle výběru uživatele.
 
+13. **Převodník teplot**
+    - Program pro převod teplot mezi stupni Celsius a Fahrenheit.
 ## Popis projektů
 
 - Automat na kávu – jednoduchý program pro výběr kávy.
@@ -54,6 +56,7 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 - Evidence kontaktů – program pro správu kontaktů, který umožňuje ukládat jména a telefonní čísla, vyhledávat kontakty a mazat je.
 - Kalkulačka slev – program, který vypočítá ušetřenou částku a výslednou cenu podle zadané slevy.
 - Generátor pozdravů – jednoduchý program, který vytvoří pozdrav podle zadaného jména a vybrané možnosti.
+- Převodník teplot – program, který umožňuje převádět teploty mezi stupni Celsius a Fahrenheit.
 
 ## Použité technologie
 
