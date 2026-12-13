@@ -45,6 +45,9 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 
 14. **Výpočet obdélníku**
     - Program pro výpočet obsahu a obvodu obdélníku.
+   
+15. **Kalkulačka věku**
+    - Program pro výpočet přibližného věku podle roku narození.
 ## Popis projektů
 
 - Automat na kávu – jednoduchý program pro výběr kávy.
@@ -61,6 +64,7 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 - Generátor pozdravů – jednoduchý program, který vytvoří pozdrav podle zadaného jména a vybrané možnosti.
 - Převodník teplot – program, který umožňuje převádět teploty mezi stupni Celsius a Fahrenheit.
 - Výpočet obdélníku – program, který vypočítá obsah a obvod podle zadané délky a šířky.
+- Kalkulačka věku – program, který podle zadaného roku narození vypočítá přibližný věk uživatele.
 
 ## Použité technologie
 
