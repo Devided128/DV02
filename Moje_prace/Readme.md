@@ -51,6 +51,9 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 
 16. **Kontrola sudého a lichého čísla**
     - Program, který zjistí, jestli je zadané číslo sudé nebo liché.
+
+17. **Textový analyzátor**
+    - Program pro analýzu textu a počítání jeho jednotlivých částí.
 ## Popis projektů
 
 - Automat na kávu – jednoduchý program pro výběr kávy.
@@ -69,6 +72,7 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 - Výpočet obdélníku – program, který vypočítá obsah a obvod podle zadané délky a šířky.
 - Kalkulačka věku – program, který podle zadaného roku narození vypočítá přibližný věk uživatele.
 - Kontrola sudého a lichého čísla – program, který pomocí matematického operátoru zjistí, jestli je číslo sudé nebo liché.
+- Textový analyzátor – program, který analyzuje zadaný text, počítá znaky, slova, písmena a samohlásky a hledá nejdelší slovo.
 
 ## Použité technologie
 
