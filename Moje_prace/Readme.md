@@ -54,6 +54,9 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 
 17. **Textový analyzátor**
     - Program pro analýzu textu a počítání jeho jednotlivých částí.
+
+18. **Správce známek**
+    - Program pro ukládání známek a výpočet jejich průměru.
 ## Popis projektů
 
 - Automat na kávu – jednoduchý program pro výběr kávy.
@@ -73,6 +76,7 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 - Kalkulačka věku – program, který podle zadaného roku narození vypočítá přibližný věk uživatele.
 - Kontrola sudého a lichého čísla – program, který pomocí matematického operátoru zjistí, jestli je číslo sudé nebo liché.
 - Textový analyzátor – program, který analyzuje zadaný text, počítá znaky, slova, písmena a samohlásky a hledá nejdelší slovo.
+- Správce známek – program, který umožňuje přidávat známky, zobrazovat je a vypočítat jejich průměr.
 
 ## Použité technologie
 
