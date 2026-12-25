@@ -57,6 +57,9 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 
 18. **Správce známek**
     - Program pro ukládání známek a výpočet jejich průměru.
+
+19. **Generátor náhodných čísel**
+    - Program pro generování náhodných čísel podle zadaného rozsahu.
 ## Popis projektů
 
 - Automat na kávu – jednoduchý program pro výběr kávy.
@@ -77,6 +80,7 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 - Kontrola sudého a lichého čísla – program, který pomocí matematického operátoru zjistí, jestli je číslo sudé nebo liché.
 - Textový analyzátor – program, který analyzuje zadaný text, počítá znaky, slova, písmena a samohlásky a hledá nejdelší slovo.
 - Správce známek – program, který umožňuje přidávat známky, zobrazovat je a vypočítat jejich průměr.
+- Generátor náhodných čísel – program, který umožňuje nastavit rozsah a počet náhodně generovaných čísel.
 
 ## Použité technologie
 
