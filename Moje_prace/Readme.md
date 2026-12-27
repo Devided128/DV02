@@ -60,6 +60,9 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 
 19. **Generátor náhodných čísel**
     - Program pro generování náhodných čísel podle zadaného rozsahu.
+
+20. **Generátor náhodných týmů**
+    - Program pro náhodné rozdělování lidí do týmů.
 ## Popis projektů
 
 - Automat na kávu – jednoduchý program pro výběr kávy.
@@ -81,6 +84,7 @@ Tento repozitář obsahuje moje domácí programátorské projekty vytvořené v
 - Textový analyzátor – program, který analyzuje zadaný text, počítá znaky, slova, písmena a samohlásky a hledá nejdelší slovo.
 - Správce známek – program, který umožňuje přidávat známky, zobrazovat je a vypočítat jejich průměr.
 - Generátor náhodných čísel – program, který umožňuje nastavit rozsah a počet náhodně generovaných čísel.
+- Generátor náhodných týmů – náhodné rozdělování lidí do týmů podle zadané velikosti.
 
 ## Použité technologie
 
